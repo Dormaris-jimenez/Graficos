@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Formulario con Gráfico</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+
+<div class="container">
+<h2>Generador de Gráfico</h2>
+
+
+<label for="tipoGrafico">Seleccione el tipo de gráfico:</label>
+<select id="tipoGrafico">
+<option value="bar">Barras</option>
+<option value="line">Líneas</option>
+<option value="pie">Circular</option>
+</select>
+
+
+<button onclick="generarGrafico()">Generar Gráfico</button>
+
+
+<div id="chartContainer">
+<canvas id="grafico"></canvas>
+</div>
+</div>
+
+<footer> &copf; Dormaris Jimenez Batista 100467931</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
+
+
